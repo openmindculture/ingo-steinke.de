@@ -69,6 +69,7 @@ if (
   strpos($post_msg, ' porn') !== false ||
   strpos($post_msg, ' PORNHUB') !== false ||
   strpos($post_msg, 'ONLYFANS') !== false ||
+  strpos($post_msg, 'GrowGanic') !== false ||
   strpos($post_msg, ' C!P') !== false ||
   strpos($post_msg, ' C!P') !== false ||
   strpos($post_msg, 'boursobank') !== false ||
@@ -272,6 +273,7 @@ if (
   strpos($post_emailfon, 'spar-highlight.de') !== false ||
   strpos($post_emailfon, 'guestpostoutreach.top') !== false ||
   strpos($post_emailfon, 'finance-and-investments@ukr.net') !== false ||
+  strpos($post_emailfon, 'growganic.io') !== false ||
   str_starts_with($post_emailfon, 'xrumer') !== false ||
   str_ends_with($post_emailfon, '@gmx.com') ||
   str_ends_with($post_emailfon, '.ru') ||
