@@ -274,6 +274,8 @@ if (
   strpos($post_emailfon, 'guestpostoutreach.top') !== false ||
   strpos($post_emailfon, 'finance-and-investments@ukr.net') !== false ||
   strpos($post_emailfon, 'growganic.io') !== false ||
+  strpos($post_emailfon, 'oriole.info') !== false ||
+  strpos($post_emailfon, 'accsmarket.net') !== false ||
   str_starts_with($post_emailfon, 'xrumer') !== false ||
   str_ends_with($post_emailfon, '@gmx.com') ||
   str_ends_with($post_emailfon, '.ru') ||
@@ -282,6 +284,7 @@ if (
   strpos($post_name, 'Amandapeaceame') !== false ||
   strpos($post_name, 'AmeliaDog') !== false ||
   strpos($post_name, 'Andrewinild') !== false ||
+  strpos($post_name, 'AntonioRot') !== false ||
   strpos($post_name, 'Brentscoke') !== false ||
   strpos($post_name, 'Cameronvom') !== false ||
   strpos($post_name, 'Daviddus') !== false ||
@@ -295,6 +298,7 @@ if (
   strpos($post_name, 'MichaelLed') !== false ||
   strpos($post_name, 'Nataler') !== false ||
   strpos($post_name, 'Phillippoify') !== false ||
+  strpos($post_name, 'RobertOrivy') !== false ||
   strpos($post_name, 'Robertsaups') !== false ||
   strpos($post_name, 'Ronaldslura') !== false ||
   strpos($post_name, 'Tracyselty') !== false ||
